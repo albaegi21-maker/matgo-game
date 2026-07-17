@@ -1,0 +1,6 @@
+{
+  "name": "한국 전통 맞고",
+  "description": "깔끔하고 세련된 디자인의 2인용 한국 전통 맞고 게임입니다. 사용자와 컴퓨터 AI가 대결합니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
